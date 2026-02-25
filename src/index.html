@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abelyn | Full Stack Developer & Designer</title>
+    <meta name="description"
+        content="Professional portfolio of Abelyn, a Full Stack Developer specializing in React, Node.js, Express, and MongoDB.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="cursor-follower"></div>
+
+    <header id="header">
+        <nav class="container">
+            <div class="logo">A<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions" style="display: flex; align-items: center;">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">Available for Projects</span>
+                    <h1>Building <span>Digital Experiences</span> That Scale</h1>
+                    <p>I help businesses and individuals bring their ideas to life with modern web and mobile solutions
+                        using the latest technologies.</p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary">Work With Me</a>
+                        <a href="#services" class="btn btn-outline">My Services</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="blob"></div>
+                    <div class="profile-frame">
+                        <img src="arjaypic.png" alt="Arjay Profile" class="profile-img" id="profile-img-preview">
+                        <i class="fa-solid fa-code-branch floating-icon"></i>
+                        <i class="fa-solid fa-database floating-icon"></i>
+                        <i class="fa-solid fa-server floating-icon"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <span>Scroll Down</span>
+                <i class="fa-solid fa-arrow-down-long"></i>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About Me</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Hi, I'm Arjay</h3>
+                        <p>I'm a passionate developer with a knack for creating clean, efficient, and user-friendly
+                            digital products. My journey in tech is driven by curiosity and a desire to solve complex
+                            problems through code.</p>
+                        <p>I specialize in building robust applications that not only look great but also perform
+                            flawlessly under pressure. Whether it's a simple landing page or a complex enterprise
+                            system, I bring the same level of dedication and detail to every project.</p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <h4>100%</h4>
+                                <p>Client Satisfaction</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4>24/7</h4>
+                                <p>Support</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-details">
+                        <div class="detail-card glass">
+                            <i class="fa-solid fa-rocket"></i>
+                            <h4>My Mission</h4>
+                            <p>To deliver high-quality code that empowers businesses and enhances user experiences.</p>
+                        </div>
+                        <div class="detail-card glass">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <h4>My Vision</h4>
+                            <p>Staying at the forefront of technology to provide innovative solutions that stand the
+                                test of time.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Services</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card glass animate-on-scroll">
+                        <div class="icon-box"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Web Development</h3>
+                        <p>Modern, responsive, and blazing fast websites tailored to your specific business needs.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> E-commerce Solutions</li>
+                            <li><i class="fa-solid fa-check"></i> Custom Web Apps</li>
+                            <li><i class="fa-solid fa-check"></i> Landing Pages</li>
+                        </ul>
+                    </div>
+                    <div class="service-card glass animate-on-scroll">
+                        <div class="icon-box"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h3>Mobile Applications</h3>
+                        <p>Cross-platform mobile apps that provide a seamless user experience on both iOS and Android.
+                        </p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> React Native Apps</li>
+                            <li><i class="fa-solid fa-check"></i> UI/UX Design</li>
+                            <li><i class="fa-solid fa-check"></i> Integration Services</li>
+                        </ul>
+                    </div>
+                    <div class="service-card glass animate-on-scroll">
+                        <div class="icon-box"><i class="fa-solid fa-gears"></i></div>
+                        <h3>Backend & APIs</h3>
+                        <p>Robust backend architectures and scalable APIs to power your frontend applications.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> RESTful API Design</li>
+                            <li><i class="fa-solid fa-check"></i> Database Management</li>
+                            <li><i class="fa-solid fa-check"></i> Server Security</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Tech Stack</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="skills-flex">
+                    <div class="skill-item" title="React.js">
+                        <i class="fa-brands fa-react"></i>
+                        <span>React.js</span>
+                    </div>
+                    <div class="skill-item" title="Node.js">
+                        <i class="fa-brands fa-node-js"></i>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="skill-item" title="Express.js">
+                        <i class="fa-solid fa-server"></i>
+                        <span>Express.js</span>
+                    </div>
+                    <div class="skill-item" title="MongoDB">
+                        <i class="fa-solid fa-database"></i>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Get In Touch</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Let's talk about your project</h3>
+                        <p>Ready to take your business to the next level? Feel free to reach out for a consultation or
+                            just to say hi!</p>
+                        <div class="info-items">
+                            <div class="info-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>arjayjamero06@gmail.com</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>Based in Philippines</span>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#"><i class="fa-brands fa-github"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact-form glass" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Arjay. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
